@@ -1,0 +1,66 @@
+[project]
+name = "gcode-emulator"
+version = "2.3.0"
+description = "Parse, analyze, and emulate G-code for CNC and additive manufacturing workflows"
+authors = [
+    {name = "Nick Garfield", email = "nick.garfield@composites.maine.edu"},
+    {name = "Britt Helten", email = "britt.helten@composites.maine.edu"},
+]
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.11,<4.0"
+keywords = ["gcode", "cnc", "additive-manufacturing", "3d-printing", "emulation", "lfam"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Manufacturing",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Software Development :: Interpreters",
+]
+dependencies = [
+    "numpy>=1.26,<3.0",
+    "pandas>=2.2.2,<3.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/UMaine-ASCC/gcode-emulator"
+Repository = "https://github.com/UMaine-ASCC/gcode-emulator"
+Changelog = "https://github.com/UMaine-ASCC/gcode-emulator/blob/main/CHANGELOG.md"
+Documentation = "https://umaine-ascc.github.io/gcode-emulator/"
+Issues = "https://github.com/UMaine-ASCC/gcode-emulator/issues"
+
+[project.optional-dependencies]
+viz = ["pyvista>=0.46.4,<0.47", "plotly>=5.24.1,<6.0.0", "matplotlib>=3.10.1,<4.0.0"]
+
+# Ship the new package and the deprecated gcode_reader compatibility shim.
+[tool.hatch.build.targets.wheel]
+packages = ["gcode_emulator", "gcode_reader"]
+
+[tool.hatch.build.targets.sdist]
+include = ["gcode_emulator", "gcode_reader", "tests", "README.md", "CHANGELOG.md", "LICENSE"]
+
+# Runtime dependencies live in [project.dependencies] above; Poetry still
+# manages the dependency groups below and the lock file.
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.3"
+black = "^24.10.0"
+pylint = "^3.3.8"
+
+[tool.poetry.group.docs.dependencies]
+sphinx = "^7.0"
+myst-parser = "^3.0"
+sphinx-autoapi = "^3.0"
+furo = "^2024.1"
+
+[tool.poetry.group.extras.dependencies]
+jupyterlab = "^4.2.5"
+ipykernel = "^6.29.5"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

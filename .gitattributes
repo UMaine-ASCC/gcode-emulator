@@ -1,0 +1,18 @@
+# Every branch adds entries under the same "## [Unreleased]" heading, which is
+# the same hunk in every diff, so any two open branches conflict on it. The union
+# driver keeps both sides instead of conflicting.
+#
+# Union aligns by line position and takes both sides of anything it cannot
+# reconcile. That makes it safe ONLY for an append-only flat list: adding a
+# bullet is fine, but editing an existing line on two branches silently
+# duplicates it, and ### subsection headings get duplicated once branches add
+# differing numbers of bullets above them. [Unreleased] is therefore a flat,
+# self-labelled list with no subsections. See AGENTS.md.
+CHANGELOG.md merge=union
+
+# Kept out of the public GitHub release. `git archive` honors export-ignore, and
+# the export-github CI job publishes only what it emits.
+.gitlab-ci.yml export-ignore
+.gitlab/ export-ignore
+# Clones the GitLab repository over SSH; unusable outside the group.
+Dockerfile export-ignore

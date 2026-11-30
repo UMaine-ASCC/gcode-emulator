@@ -1,0 +1,38 @@
+# Mirrors the test and lint stages of the internal GitLab pipeline, so a pull
+# request here is held to the same bar before it is ported.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_call:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install poetry
+      # Test the pinned versions we ship rather than re-resolving.
+      - run: poetry check --lock
+      - run: poetry install
+      - run: poetry run pytest
+
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install poetry
+      - run: poetry install
+      - run: poetry run black --check .
+      - run: poetry run pylint gcode_emulator --fail-under=8.1

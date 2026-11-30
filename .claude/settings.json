@@ -1,0 +1,17 @@
+{
+  "$comment": "Conventions live in AGENTS.md; this file only grants permissions. git push and MR creation are deliberately absent so they prompt for human approval every time (AGENTS.md hard rules). A developer who wants either automated adds it to their own .claude/settings.local.json, which is gitignored. Deny is not used here, because deny wins over allow and would block that opt-in.",
+  "permissions": {
+    "allow": [
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git branch:*)",
+      "Bash(git show:*)",
+      "Bash(git merge-base:*)",
+      "Bash(git ls-files:*)",
+      "Bash(*python.exe -m pytest:*)",
+      "Bash(*python.exe -m black:*)",
+      "Bash(*python.exe -m pylint:*)"
+    ]
+  }
+}

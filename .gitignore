@@ -1,0 +1,27 @@
+__pycache__
+.vscode
+tests/output_files/*
+*.aes
+*.vtk
+*.pvsm
+*.csv
+*.gif
+*.ipynb_checkpoints
+debug
+dist
+_build
+_static
+
+# Per-developer agent config. The shared contract (AGENTS.md, .claude/CLAUDE.md,
+# .claude/settings.json) is tracked; personal extensions and machine-specific
+# setup are not.
+AGENTS.local.md
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/history.jsonl
+.claude/projects/
+
+# Per-machine calibration. These hold measured values from a specific machine
+# and are deliberately local; see docs/machine_settings.md.
+*.machine.json
+machine_settings/

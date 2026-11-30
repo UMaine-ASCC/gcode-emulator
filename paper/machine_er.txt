@@ -1,0 +1,76 @@
+%%{init: {"er": {"useMaxWidth": false, "entityPadding": 5}}}%%
+erDiagram
+    GcodeParser    }|--|| SyntaxDefinition      : "configured by"
+    GcodeParser    ||--|{ Command               : "produces"
+    GcodeExporter  }|--|| SyntaxDefinition      : "configured by"
+
+    MachineRegistry ||--|{ Machine              : "resolves by name"
+    Machine ||--|| GcodeParser                  : "contains"
+    Machine ||--|| MachineSettings              : "configured by"
+    Machine ||--|{ Operation                    : "processes"
+    Machine ||--|{ Tool                         : "contains"
+    Machine ||--|| GcodeExporter                : "contains"
+    Machine ||--|| MotionProfile                : "contains"
+
+    Operation      ||--|{ Command               : "contains"
+    Operation      ||--|{ ProcessData           : "produces"
+    ProcessData    ||--o| AdditiveProcessData   : "is"
+    ProcessData    ||--o| SubtractiveProcessData : "is"
+
+    MotionProfile  ||--|{ MotionSegment         : "plans"
+
+    Tool ||--o| Extruder                        : "is"
+    Tool ||--o| MillingTool                     : "is"
+    Extruder ||--o| ScrewExtruder               : "is"
+    Extruder ||--o| StepperExtruder             : "is"
+    ScrewExtruder ||--o| ScrewModel             : "uses"
+
+    Machine {}
+    MachineRegistry { str  name
+                      list aliases }
+    SyntaxDefinition { re   command_re
+                       re   word_re
+                       dict word_map
+                       dict code_map }
+    GcodeParser { dict syntax
+                  dict g_dispatch }
+    Command { str  TAG
+              str  raw
+              int  source_line
+              dict settings }
+    MachineSettings { str   flavor
+                      float max_velocity
+                      float max_acceleration
+                      float max_jerk
+                      float travel_velocity
+                      float junction_deviation
+                      any   machine_specific_keys }
+    MotionProfile { float max_velocity
+                    float max_acceleration
+                    float max_jerk
+                    float junction_deviation
+                    type  profile_type }
+    MotionSegment { tup   initial_position
+                    tup   final_position
+                    float initial_velocity
+                    float target_velocity
+                    float final_velocity }
+    Tool { bool on }
+    ScrewModel { float nozzle_diameter
+                 float displacement
+                 float flow_rate_time_base_s }
+    GcodeExporter { dict syntax
+                    tup  write_order }
+    Operation { str  name
+                type processed_by_machine }
+    ProcessData { float elapsed_time
+                  tup   location
+                  tup   tool_direction
+                  float distance
+                  float feed_rate }
+    AdditiveProcessData { float deposited_volume
+                          float purged_volume
+                          float bead_area
+                          type  extruder_type }
+    SubtractiveProcessData { float spindle_speed
+                             float removed_volume }

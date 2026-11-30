@@ -1,0 +1,79 @@
+Total Time Estimate: 28 min 23 sec
+Total Adjusted Time: 2 hr 23 min 52 sec
+Volume: 619.11 in³
+Printing Distance: 11952.7 in
+Travel Distance: 737.983 in
+Total Distance: 12690.7 in
+Approximate Weight (ABS 20% CF): 11.5657 kg
+Total print time: 28 min 23 sec
+Total adjusted time: 2 hr 23 min 51 sec
+Minimum Layer Time Layer #37, 0:00:24.436
+Maximum Layer Time Layer #67, 0:01:21.783
+Layer 0 0:00:00.250, Total Time So Far 0:00:00.250
+Layer 1 0:00:33.353, Adjusted 0:02:36.370, Total Time So Far 0:02:36.287
+Layer 2 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:04:44.755
+Layer 3 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:06:53.222
+Layer 4 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:09:01.689
+Layer 5 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:11:10.157
+Layer 6 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:13:18.624
+Layer 7 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:15:27.920
+Layer 8 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:17:35.559
+Layer 9 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:19:44.270
+Layer 10 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:21:52.494
+Layer 11 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:24:00.961
+Layer 12 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:26:09.429
+Layer 13 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:28:17.896
+Layer 14 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:30:26.364
+Layer 15 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:32:34.831
+Layer 16 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:34:43.299
+Layer 17 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:36:51.766
+Layer 18 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:39:00.233
+Layer 19 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:41:08.701
+Layer 20 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:43:17.168
+Layer 21 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:45:25.636
+Layer 22 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:47:34.103
+Layer 23 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:49:42.571
+Layer 24 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:51:51.380
+Layer 25 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:53:59.505
+Layer 26 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:56:07.973
+Layer 27 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 0:58:16.440
+Layer 28 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:00:24.908
+Layer 29 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:02:33.375
+Layer 30 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:04:41.843
+Layer 31 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:06:50.310
+Layer 32 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:08:58.777
+Layer 33 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:11:07.245
+Layer 34 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:13:15.712
+Layer 35 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:15:24.180
+Layer 36 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:17:32.647
+Layer 37 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:19:41.115
+Layer 38 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:21:49.582
+Layer 39 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:23:58.490
+Layer 40 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:26:06.517
+Layer 41 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:28:14.984
+Layer 42 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:30:23.452
+Layer 43 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:32:31.919
+Layer 44 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:34:40.387
+Layer 45 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:36:48.854
+Layer 46 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:38:57.321
+Layer 47 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:41:05.789
+Layer 48 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:43:14.256
+Layer 49 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:45:22.724
+Layer 50 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:47:31.191
+Layer 51 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:49:39.659
+Layer 52 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:51:48.126
+Layer 53 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:53:56.593
+Layer 54 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:56:05.610
+Layer 55 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 1:58:13.528
+Layer 56 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 2:00:21.996
+Layer 57 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 2:02:30.463
+Layer 58 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 2:04:38.930
+Layer 59 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 2:06:47.398
+Layer 60 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 2:08:55.865
+Layer 61 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 2:11:04.333
+Layer 62 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 2:13:12.800
+Layer 63 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 2:15:21.268
+Layer 64 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 2:17:29.735
+Layer 65 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 2:19:38.202
+Layer 66 0:00:24.436, Adjusted 0:02:08.467, Total Time So Far 2:21:46.670
+Layer 67 0:01:21.783, Adjusted 0:02:05.467, Total Time So Far 2:23:52.137

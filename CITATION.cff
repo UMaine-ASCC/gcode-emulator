@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "G-code Emulator"
+type: software
+authors:
+  - family-names: Garfield
+    given-names: Nick
+    orcid: "https://orcid.org/0009-0007-0390-0716"
+  - family-names: Helten
+    given-names: Britt
+    orcid: "https://orcid.org/0009-0004-6339-2213"
+version: 2.3.0
+date-released: "2026-11-13"
+doi: 10.5281/zenodo.17645205
+license: Apache-2.0
+repository-code: "https://github.com/UMaine-ASCC/gcode-emulator"
+keywords:
+  - G-code
+  - additive manufacturing
+  - process simulation

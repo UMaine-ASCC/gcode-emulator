@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 12 96 96" role="img" aria-label="G-code Emulator logo">
+<mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="120" height="120"><rect width="120" height="120" fill="#fff"/><circle cx="86.9" cy="86.9" r="11.75" fill="#000"/></mask>
+<g mask="url(#cut)" fill="none" stroke="#F2F7FC" stroke-width="13" stroke-linecap="round">
+<path d="M86.9 86.9 A38 38 0 0 0 98 60 L62 60" stroke-opacity="0.32" stroke-linejoin="round"/>
+<path d="M89.1 35.6 A38 38 0 1 0 86.9 86.9"/>
+</g>
+<circle cx="86.9" cy="86.9" r="8.25" fill="#4CC3FF"/>
+</svg>
